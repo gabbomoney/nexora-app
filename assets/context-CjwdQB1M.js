@@ -1,0 +1,1 @@
+import{r}from"./rolldown-runtime-BLXQ4ufn.js";import{t}from"./react-DH7zPAd7.js";var n=r(t()),e=n.createContext(null),i=()=>{let r=n.useContext(e);if(!r)throw Error(`useApp outside the shell`);return r},a=()=>i().profile.timezone,o=n.createContext({create:()=>{},edit:()=>{}}),s=()=>n.useContext(o);export{a,s as i,o as n,i as r,e as t};

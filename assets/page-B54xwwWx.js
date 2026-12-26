@@ -1,0 +1,1 @@
+import{t}from"./forms-B0T92A73.js";import{d as e}from"./crypto-ELm8WICv.js";import{i}from"./is-svg-element-CCGXHZy8.js";var r=i(),n={title:`Accedi`};async function a({searchParams:i}){return r.jsx(t,{demo:!e.supabase&&e.demo,linkError:(await i).errore===`link`})}export{a as default,n as metadata};

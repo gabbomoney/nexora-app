@@ -1,0 +1,1 @@
+import{n}from"./forms-B0T92A73.js";import{i}from"./is-svg-element-CCGXHZy8.js";var e=i(),r={title:`Recupera password`};function t(){return e.jsx(n,{})}export{t as default,r as metadata};

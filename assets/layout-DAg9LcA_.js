@@ -1,0 +1,1 @@
+import{Ot as e,l as n}from"./auth-DyfPsqT3.js";import{t}from"./frame-t7b5dzC0.js";import{i}from"./is-svg-element-CCGXHZy8.js";var r=i();async function a({children:i}){let a=await n();return a&&e(a.onboarded_at?`/dashboard`:`/onboarding`),r.jsx(t,{children:i})}export{a as default};

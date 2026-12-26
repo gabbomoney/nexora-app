@@ -1,0 +1,1 @@
+var e=()=>{throw Error(`Not available in the browser edition`)},t=e,n=e,r=e;export{e as i,t as n,n as r,r as t};

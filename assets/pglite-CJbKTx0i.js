@@ -1,0 +1,1 @@
+export{t as PGlite}from"./pglite-CRSiOpUt.js";

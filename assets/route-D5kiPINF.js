@@ -1,0 +1,1 @@
+import{t}from"./http-CPEG16Iu.js";import{d as e}from"./queries-CSOqBiPl.js";var n=t(async()=>Response.json(await e(12)));export{n as GET};

@@ -1,0 +1,1 @@
+import{i}from"./forms-B0T92A73.js";import{t}from"./frame-t7b5dzC0.js";import{i as n}from"./is-svg-element-CCGXHZy8.js";var r=n(),e={title:`Nuova password`};async function a({searchParams:n}){return r.jsx(t,{children:r.jsx(i,{token:(await n).token??null})})}export{a as default,e as metadata};

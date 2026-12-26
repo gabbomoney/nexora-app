@@ -1,0 +1,1 @@
+import{r}from"./forms-B0T92A73.js";import{i}from"./is-svg-element-CCGXHZy8.js";var n=i(),e={title:`Registrati`};function t(){return n.jsx(r,{})}export{t as default,e as metadata};
